@@ -51,3 +51,7 @@ const contactParagraphs = Array.from(contactP);
 contactParagraphs[0].textContent = siteContent.contact["address"];
 contactParagraphs[1].textContent = siteContent.contact["phone"];
 contactParagraphs[2].textContent = siteContent.contact["email"];
+
+const footerLink = document.querySelector("footer a");
+footerLink.textContent = siteContent.footer["copyright"];
+footerLink.classList.add("bold");
