@@ -32,3 +32,15 @@ const topContentP = document.querySelectorAll(".top-content .text-content p");
 const topComponentP = Array.from(topContentP);
 topComponentP[0].textContent = siteContent["top-content"]["left-content"];
 topComponentP[1].textContent = siteContent["top-content"]["right-content"];
+
+const bottomContentH4 = document.querySelectorAll(".bottom-content .text-content h4");
+const bottomComponentH4 = Array.from(bottomContentH4);
+bottomComponentH4[0].textContent = siteContent["bottom-content"]["left-h4"];
+bottomComponentH4[1].textContent = siteContent["bottom-content"]["middle-h4"];
+bottomComponentH4[2].textContent = siteContent["bottom-content"]["right-h4"];
+
+const bottomContentP = document.querySelectorAll(".bottom-content .text-content p");
+const bottomComponentP = Array.from(bottomContentP);
+bottomComponentP[0].textContent = siteContent["bottom-content"]["left-content"];
+bottomComponentP[1].textContent = siteContent["bottom-content"]["middle-content"];
+bottomComponentP[2].textContent = siteContent["bottom-content"]["right-content"];
