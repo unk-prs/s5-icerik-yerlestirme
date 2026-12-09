@@ -1,21 +1,21 @@
 {
   "stats": {
-    "expected": 4,
-    "unexpected": 10,
+    "expected": 5,
+    "unexpected": 9,
     "skipped": 0,
     "flaky": 0,
-    "duration": 6537
+    "duration": 5965
   },
   "tests": [
     {
       "title": "Logo görseli doğru src'ye sahip olmalı",
       "status": "passed",
-      "duration": 553
+      "duration": 547
     },
     {
       "title": "Nav linkleri doğru text ve 'italic' class'ına sahip olmalı",
       "status": "passed",
-      "duration": 87
+      "duration": 86
     },
     {
       "title": "CTA başlığı doğru text içermeli",
@@ -24,13 +24,13 @@
     },
     {
       "title": "CTA butonu doğru text içermeli",
-      "status": "failed",
-      "duration": 146
+      "status": "passed",
+      "duration": 63
     },
     {
       "title": "CTA görseli doğru src'ye sahip olmalı",
       "status": "failed",
-      "duration": 627
+      "duration": 145
     },
     {
       "title": "Middle img doğru src'ye sahip olmalı",
@@ -40,37 +40,37 @@
     {
       "title": "Top content başlıkları doğru olmalı",
       "status": "failed",
-      "duration": 643
+      "duration": 634
     },
     {
       "title": "Top content paragrafları doğru olmalı",
       "status": "failed",
-      "duration": 631
+      "duration": 637
     },
     {
       "title": "Bottom content başlıkları doğru olmalı",
       "status": "failed",
-      "duration": 626
+      "duration": 627
     },
     {
       "title": "Bottom content paragrafları doğru olmalı",
       "status": "failed",
-      "duration": 625
+      "duration": 632
     },
     {
       "title": "Contact başlığı doğru olmalı",
       "status": "failed",
-      "duration": 648
+      "duration": 632
     },
     {
       "title": "Contact bilgileri doğru olmalı",
       "status": "failed",
-      "duration": 627
+      "duration": 628
     },
     {
       "title": "Footer linki doğru text'e ve 'bold' class'ına sahip olmalı",
       "status": "failed",
-      "duration": 628
+      "duration": 638
     },
     {
       "title": "index.html içeriği değişmemiş olmalı",
