@@ -4,6 +4,7 @@ console.log("Site içeriği", siteContent);
 
 /* Kodlar buradan aşağıya */
 document.getElementById("logo-img").src = siteContent.images["logo-img"];
+
 const navA = document.querySelectorAll('nav a');
 navA.forEach(a => a.classList.add('italic'));
 const links = Array.from(navA);
@@ -21,3 +22,13 @@ document.querySelector(".cta .cta-text button").textContent = siteContent.cta.bu
 document.getElementById("cta-img").src = siteContent.images["cta-img"];
 
 document.getElementById("middle-img").src = siteContent.images["accent-img"];
+
+const topContentH4 = document.querySelectorAll(".top-content .text-content h4");
+const topComponentH4 = Array.from(topContentH4);
+topComponentH4[0].textContent = siteContent["top-content"]["left-h4"];
+topComponentH4[1].textContent = siteContent["top-content"]["right-h4"];
+
+const topContentP = document.querySelectorAll(".top-content .text-content p");
+const topComponentP = Array.from(topContentP);
+topComponentP[0].textContent = siteContent["top-content"]["left-content"];
+topComponentP[1].textContent = siteContent["top-content"]["right-content"];
