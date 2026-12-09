@@ -15,3 +15,5 @@ links.forEach((link, index) => {
     link.textContent = text;
   }
 });
+
+document.querySelector(".cta .cta-text h1").textContent = siteContent.cta.h1;
