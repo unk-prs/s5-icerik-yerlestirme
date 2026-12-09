@@ -1,76 +1,76 @@
 {
   "stats": {
-    "expected": 5,
-    "unexpected": 9,
+    "expected": 7,
+    "unexpected": 7,
     "skipped": 0,
     "flaky": 0,
-    "duration": 5965
+    "duration": 4865
   },
   "tests": [
     {
       "title": "Logo görseli doğru src'ye sahip olmalı",
       "status": "passed",
-      "duration": 547
+      "duration": 551
     },
     {
       "title": "Nav linkleri doğru text ve 'italic' class'ına sahip olmalı",
       "status": "passed",
-      "duration": 86
+      "duration": 84
     },
     {
       "title": "CTA başlığı doğru text içermeli",
       "status": "passed",
-      "duration": 61
+      "duration": 64
     },
     {
       "title": "CTA butonu doğru text içermeli",
       "status": "passed",
-      "duration": 63
+      "duration": 65
     },
     {
       "title": "CTA görseli doğru src'ye sahip olmalı",
-      "status": "failed",
-      "duration": 145
+      "status": "passed",
+      "duration": 65
     },
     {
       "title": "Middle img doğru src'ye sahip olmalı",
-      "status": "failed",
-      "duration": 631
+      "status": "passed",
+      "duration": 59
     },
     {
       "title": "Top content başlıkları doğru olmalı",
       "status": "failed",
-      "duration": 634
+      "duration": 148
     },
     {
       "title": "Top content paragrafları doğru olmalı",
       "status": "failed",
-      "duration": 637
+      "duration": 629
     },
     {
       "title": "Bottom content başlıkları doğru olmalı",
       "status": "failed",
-      "duration": 627
+      "duration": 633
     },
     {
       "title": "Bottom content paragrafları doğru olmalı",
       "status": "failed",
-      "duration": 632
+      "duration": 645
     },
     {
       "title": "Contact başlığı doğru olmalı",
       "status": "failed",
-      "duration": 632
+      "duration": 640
     },
     {
       "title": "Contact bilgileri doğru olmalı",
       "status": "failed",
-      "duration": 628
+      "duration": 633
     },
     {
       "title": "Footer linki doğru text'e ve 'bold' class'ına sahip olmalı",
       "status": "failed",
-      "duration": 638
+      "duration": 645
     },
     {
       "title": "index.html içeriği değişmemiş olmalı",
