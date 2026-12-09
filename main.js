@@ -44,3 +44,10 @@ const bottomComponentP = Array.from(bottomContentP);
 bottomComponentP[0].textContent = siteContent["bottom-content"]["left-content"];
 bottomComponentP[1].textContent = siteContent["bottom-content"]["middle-content"];
 bottomComponentP[2].textContent = siteContent["bottom-content"]["right-content"];
+
+document.querySelector(".contact h4").textContent = siteContent.contact["contact-h4"];
+const contactP = document.querySelectorAll(".contact p");
+const contactParagraphs = Array.from(contactP);
+contactParagraphs[0].textContent = siteContent.contact["address"];
+contactParagraphs[1].textContent = siteContent.contact["phone"];
+contactParagraphs[2].textContent = siteContent.contact["email"];

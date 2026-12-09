@@ -1,21 +1,21 @@
 {
   "stats": {
-    "expected": 11,
-    "unexpected": 3,
+    "expected": 13,
+    "unexpected": 1,
     "skipped": 0,
     "flaky": 0,
-    "duration": 2579
+    "duration": 1540
   },
   "tests": [
     {
       "title": "Logo görseli doğru src'ye sahip olmalı",
       "status": "passed",
-      "duration": 564
+      "duration": 678
     },
     {
       "title": "Nav linkleri doğru text ve 'italic' class'ına sahip olmalı",
       "status": "passed",
-      "duration": 85
+      "duration": 84
     },
     {
       "title": "CTA başlığı doğru text içermeli",
@@ -25,12 +25,12 @@
     {
       "title": "CTA butonu doğru text içermeli",
       "status": "passed",
-      "duration": 63
+      "duration": 68
     },
     {
       "title": "CTA görseli doğru src'ye sahip olmalı",
       "status": "passed",
-      "duration": 60
+      "duration": 61
     },
     {
       "title": "Middle img doğru src'ye sahip olmalı",
@@ -40,12 +40,12 @@
     {
       "title": "Top content başlıkları doğru olmalı",
       "status": "passed",
-      "duration": 61
+      "duration": 60
     },
     {
       "title": "Top content paragrafları doğru olmalı",
       "status": "passed",
-      "duration": 62
+      "duration": 63
     },
     {
       "title": "Bottom content başlıkları doğru olmalı",
@@ -55,22 +55,22 @@
     {
       "title": "Bottom content paragrafları doğru olmalı",
       "status": "passed",
-      "duration": 64
+      "duration": 63
     },
     {
       "title": "Contact başlığı doğru olmalı",
-      "status": "failed",
-      "duration": 154
+      "status": "passed",
+      "duration": 64
     },
     {
       "title": "Contact bilgileri doğru olmalı",
-      "status": "failed",
-      "duration": 638
+      "status": "passed",
+      "duration": 62
     },
     {
       "title": "Footer linki doğru text'e ve 'bold' class'ına sahip olmalı",
       "status": "failed",
-      "duration": 634
+      "duration": 143
     },
     {
       "title": "index.html içeriği değişmemiş olmalı",
