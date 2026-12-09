@@ -6,4 +6,12 @@ console.log("Site içeriği", siteContent);
 document.getElementById("logo-img").src = siteContent.images["logo-img"];
 const navA = document.querySelectorAll('nav a');
 navA.forEach(a => a.classList.add('italic'));
-console.log(navA);
+const links = Array.from(navA);
+
+links.forEach((link, index) => {
+  const key = `nav-item-${index + 1}`;
+  const text = siteContent.nav[key];
+  if (text) {
+    link.textContent = text;
+  }
+});
